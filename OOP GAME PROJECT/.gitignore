@@ -8,3 +8,7 @@ build
 .kotlin
 
 ../cf streak/
+#Compiled files
+*.class
+#App generated files
+app/bin/
