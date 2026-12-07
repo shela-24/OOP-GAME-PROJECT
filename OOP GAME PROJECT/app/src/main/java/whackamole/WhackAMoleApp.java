@@ -16,7 +16,7 @@ public class WhackAMoleApp extends GameApplication {
 
     private static final int GRID = 3;
     private static final double GAME_SECONDS = 30;
-    private static final double SPAWN_SECONDS = 0.8;
+    private static final double SPAWN_SECONDS = 1 ;
 
     private final GameBoard board = new GameBoard(GRID * GRID);
     private final Text scoreText = new Text();

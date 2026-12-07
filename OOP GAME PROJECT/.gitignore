@@ -12,3 +12,6 @@ build
 *.class
 #App generated files
 app/bin/
+
+#Ignore generated files
+app/logs/
