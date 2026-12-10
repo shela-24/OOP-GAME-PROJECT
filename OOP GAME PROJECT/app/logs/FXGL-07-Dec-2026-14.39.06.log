@@ -1,0 +1,91 @@
+14:39:03.527 [main                     ] DEBUG Logger               - Configured Logger
+14:39:03.530 [main                     ] DEBUG GameApplication      - Logging settings
+Title: Whack-a-Mole
+Version: 1.0
+Width: 520
+Height: 620
+Fullscreen: false
+Intro: false
+Profiling: false
+Single step:false
+App Mode: DEVELOPER
+Menu Key: ESCAPE
+Stage Style: DECORATED
+Scene Factory: class com.almasb.fxgl.app.scene.SceneFactory
+
+14:39:03.790 [JavaFX Application Thread] DEBUG FXGLApplication      - Initializing FXGL
+14:39:03.795 [JavaFX Application Thread] INFO  Engine               - FXGL-25.0.1 (06.02.2026 21.21) on WINDOWS (J:26.0.1 FX:25.0.1)
+14:39:03.795 [JavaFX Application Thread] DEBUG Engine               - JRE Vendor Name: Oracle Corporation
+14:39:03.795 [JavaFX Application Thread] DEBUG Engine               - Running on OS: Windows 11 version 10.0
+14:39:03.795 [JavaFX Application Thread] DEBUG Engine               - Architecture: amd64
+14:39:03.795 [JavaFX Application Thread] INFO  Engine               - Source code and latest versions at: https://github.com/AlmasB/FXGL
+14:39:03.795 [JavaFX Application Thread] INFO  Engine               -       Ask questions and discuss at: https://github.com/AlmasB/FXGL/discussions
+14:39:03.863 [JavaFX Application Thread] DEBUG PrimaryStageWindow   - Creating a JavaFX scene
+14:39:03.924 [JavaFX Application Thread] DEBUG PrimaryStageWindow   - Target settings size: 520.0 x 620.0
+14:39:03.924 [JavaFX Application Thread] DEBUG PrimaryStageWindow   - Scaled scene size:    520.0 x 620.0
+14:39:03.924 [JavaFX Application Thread] DEBUG PrimaryStageWindow   - Scaled ratio: (1.0, 1.0)
+14:39:03.926 [JavaFX Application Thread] DEBUG PrimaryStageWindow   - Set initial scene to FXGLStartupScene
+14:39:03.933 [JavaFX Application Thread] DEBUG PrimaryStageWindow   - Opening main window
+14:39:04.145 [JavaFX Application Thread] DEBUG PrimaryStageWindow   - Window border size: (14.4000244140625, 37.5999755859375)
+14:39:04.145 [JavaFX Application Thread] DEBUG PrimaryStageWindow   - Scaled size: 520.0 x 620.0
+14:39:04.145 [JavaFX Application Thread] DEBUG PrimaryStageWindow   - Scaled ratio: (1.0, 1.0)
+14:39:04.145 [JavaFX Application Thread] DEBUG PrimaryStageWindow   - Scene size: 520.0 x 620.0
+14:39:04.145 [JavaFX Application Thread] DEBUG PrimaryStageWindow   - Stage size: 534.4000244140625 x 657.5999755859375
+14:39:04.158 [FXGL Background Thread 1 ] DEBUG Engine               - Initializing environment variables
+14:39:04.231 [FXGL Background Thread 1 ] DEBUG FXGLAssetLoaderServi - User app class for loading assets: class whackamole.WhackAMoleApp
+14:39:04.231 [FXGL Background Thread 1 ] DEBUG GameApplicationServi - Applying CSS: fxgl_dark.css
+14:39:04.232 [FXGL Background Thread 1 ] DEBUG FXGLAssetLoaderServi - Loading from file system: jar:file:/C:/Users/ASUS/.gradle/caches/modules-2/files-2.1/com.github.almasb/fxgl/25.0.1/f2827274919a13c12b1852b3c145182d56fea538/fxgl-25.0.1.jar!/fxglassets/ui/css/fxgl_dark.css
+14:39:04.286 [FXGL Background Thread 1 ] DEBUG GameApplicationServi - Initializing application scenes
+14:39:04.325 [FXGL Background Thread 1 ] DEBUG GameWorld            - Game world initialized
+14:39:04.369 [FXGL Background Thread 1 ] DEBUG PhysicsWorld         - Physics world initialized: appHeight=620, physics.ppm=50.0
+14:39:04.369 [FXGL Background Thread 1 ] DEBUG PhysicsWorld         - Using strategy: BRUTE_FORCE
+14:39:04.375 [FXGL Background Thread 1 ] DEBUG GameScene            - Game scene initialized: 520x620
+14:39:04.385 [FXGL Background Thread 1 ] WARN  FXGL.DefaultMenu     - FXGLDefaultMenu is not designed for resolutions < 800x600
+14:39:04.385 [FXGL Background Thread 1 ] DEBUG FXGL.DefaultMenu     - createMenuBodyGameMenu()
+14:39:04.404 [FXGL Background Thread 1 ] DEBUG FXGL.DefaultMenu     - createOptionsMenu()
+14:39:04.415 [FXGL Background Thread 1 ] DEBUG FXGLAssetLoaderServi - Loading from file system: jar:file:/C:/Users/ASUS/.gradle/caches/modules-2/files-2.1/com.github.almasb/fxgl/25.0.1/f2827274919a13c12b1852b3c145182d56fea538/fxgl-25.0.1.jar!/fxglassets/textures/particles/smoke.png
+14:39:04.485 [FXGL Background Thread 1 ] DEBUG FXGLAssetLoaderServi - Loading from file system: jar:file:/C:/Users/ASUS/.gradle/caches/modules-2/files-2.1/com.github.almasb/fxgl/25.0.1/f2827274919a13c12b1852b3c145182d56fea538/fxgl-25.0.1.jar!/fxglassets/textures/particles/trace_horizontal.png
+14:39:04.513 [FXGL Background Thread 1 ] DEBUG GameApplicationServi - Application scenes initialized
+14:39:04.525 [FXGL Background Thread 1 ] DEBUG SystemBundleService  - Loading FXGL system data
+14:39:04.530 [FXGL Background Thread 1 ] DEBUG FileSystemAccess     - Reading from: D:\OOP-GAME-PROJECT\OOP GAME PROJECT\app\system\fxgl.bundle
+14:39:04.537 [FXGL Background Thread 1 ] DEBUG SystemBundleService  - Bundle FXGL: {}
+14:39:04.537 [FXGL Background Thread 1 ] DEBUG UpdaterService       - Checking for updates
+14:39:04.542 [FXGL Background Thread 4 ] DEBUG FXGLApplication      - Loading fonts
+14:39:04.542 [FXGL Background Thread 4 ] DEBUG FXGLAssetLoaderServi - Loading from file system: jar:file:/C:/Users/ASUS/.gradle/caches/modules-2/files-2.1/com.github.almasb/fxgl/25.0.1/f2827274919a13c12b1852b3c145182d56fea538/fxgl-25.0.1.jar!/fxglassets/ui/fonts/VarelaRound-Regular.ttf
+14:39:04.543 [FXGL Background Thread 1 ] DEBUG FXGLApplication      - Loading default localization
+14:39:04.543 [FXGL Background Thread 1 ] DEBUG FXGLAssetLoaderServi - Loading from file system: jar:file:/C:/Users/ASUS/.gradle/caches/modules-2/files-2.1/com.github.almasb/fxgl/25.0.1/f2827274919a13c12b1852b3c145182d56fea538/fxgl-25.0.1.jar!/fxglassets/languages/english.lang
+14:39:04.556 [FXGL Background Thread 1 ] INFO  FXGLApplication      - FXGL initialization took: 0.397 sec
+14:39:04.556 [JavaFX Application Thread] DEBUG FXGLAssetLoaderServi - Loading from file system: jar:file:/C:/Users/ASUS/.gradle/caches/modules-2/files-2.1/com.github.almasb/fxgl/25.0.1/f2827274919a13c12b1852b3c145182d56fea538/fxgl-25.0.1.jar!/fxglassets/textures/fxgl_icon.png
+14:39:04.571 [JavaFX Application Thread] DEBUG FXGLAssetLoaderServi - Loading from file system: jar:file:/C:/Users/ASUS/.gradle/caches/modules-2/files-2.1/com.github.almasb/fxgl/25.0.1/f2827274919a13c12b1852b3c145182d56fea538/fxgl-25.0.1.jar!/fxglassets/textures/fxgl_default_cursor.png
+14:39:04.571 [FXGL Background Thread 4 ] DEBUG FXGLAssetLoaderServi - Loading from file system: jar:file:/C:/Users/ASUS/.gradle/caches/modules-2/files-2.1/com.github.almasb/fxgl/25.0.1/f2827274919a13c12b1852b3c145182d56fea538/fxgl-25.0.1.jar!/fxglassets/ui/fonts/Abel-Regular.ttf
+14:39:04.573 [FXGL Background Thread 4 ] DEBUG FXGLAssetLoaderServi - Loading from file system: jar:file:/C:/Users/ASUS/.gradle/caches/modules-2/files-2.1/com.github.almasb/fxgl/25.0.1/f2827274919a13c12b1852b3c145182d56fea538/fxgl-25.0.1.jar!/fxglassets/ui/fonts/TerminalLandMono-Regular.otf
+14:39:04.578 [FXGL Background Thread 4 ] DEBUG FXGLAssetLoaderServi - Loading from file system: jar:file:/C:/Users/ASUS/.gradle/caches/modules-2/files-2.1/com.github.almasb/fxgl/25.0.1/f2827274919a13c12b1852b3c145182d56fea538/fxgl-25.0.1.jar!/fxglassets/ui/fonts/Courier-Prime.ttf
+14:39:04.581 [JavaFX Application Thread] DEBUG Input                - Registered new binding: Screenshot - CTRL+8
+14:39:04.582 [JavaFX Application Thread] DEBUG Input                - Registered new binding: System info dump - CTRL+9
+14:39:04.582 [JavaFX Application Thread] DEBUG Input                - Registered new binding: Restart - CTRL+R
+14:39:04.584 [JavaFX Application Thread] DEBUG Input                - Registered new binding: Toggle Debug Camera - CTRL+7
+14:39:04.585 [JavaFX Application Thread] DEBUG LoopRunner           - Starting loop
+14:39:04.585 [JavaFX Application Thread] DEBUG LoopRunner           - Initializing JavaFX AnimationTimerLoop
+14:39:04.587 [JavaFX Application Thread] DEBUG GameApplicationServi - Starting new game
+14:39:04.588 [JavaFX Application Thread] DEBUG Input                - Clearing active input actions
+14:39:04.597 [JavaFX Application Thread] DEBUG GameApplicationServi - Removing overlay from FXGLStartupScene and adding to FXGLLoadingScene
+14:39:04.599 [JavaFX Application Thread] DEBUG PrimaryStageWindow   - FXGLStartupScene -> FXGLLoadingScene
+14:39:04.599 [JavaFX Application Thread] DEBUG GameApplicationServi - Clearing previous game
+14:39:04.599 [JavaFX Application Thread] DEBUG GameScene            - Clearing game scene
+14:39:04.599 [JavaFX Application Thread] DEBUG GameWorld            - Clearing game world
+14:39:04.599 [JavaFX Application Thread] DEBUG PhysicsWorld         - Clearing physics world
+14:39:04.600 [FXGL Background Thread 4 ] DEBUG FXGLApplication      - Initializing game
+14:39:04.600 [JavaFX Application Thread] DEBUG FXGLApplication      - Registering font factories with UI factory
+14:39:04.611 [FXGL Background Thread 4 ] INFO  FXGLApplication      - Game initialization took: 0.011 sec
+14:39:04.645 [JavaFX Application Thread] DEBUG Input                - Clearing active input actions
+14:39:04.650 [JavaFX Application Thread] DEBUG GameApplicationServi - Removing overlay from FXGLLoadingScene and adding to GameScene
+14:39:04.652 [JavaFX Application Thread] DEBUG PrimaryStageWindow   - FXGLLoadingScene -> GameScene
+14:39:05.279 [FXGL Background Thread 2 ] INFO  UpdaterService       - Your current version:  25.0.1
+14:39:05.279 [FXGL Background Thread 2 ] INFO  UpdaterService       - Latest stable version: 25
+14:39:06.757 [JavaFX Application Thread] DEBUG FXGLApplication      - Exiting FXGL
+14:39:06.757 [JavaFX Application Thread] DEBUG LoopRunner           - Stopping loop
+14:39:06.758 [JavaFX Application Thread] DEBUG SystemBundleService  - Saving FXGL system data
+14:39:06.759 [JavaFX Application Thread] DEBUG FileSystemAccess     - Writing to: D:\OOP-GAME-PROJECT\OOP GAME PROJECT\app\system\fxgl.bundle
+14:39:06.762 [JavaFX Application Thread] DEBUG Async                - Shutting down background threads
+14:39:06.762 [JavaFX Application Thread] DEBUG PrimaryStageWindow   - Closing main window
+14:39:06.773 [JavaFX Application Thread] DEBUG Logger               - Closing Logger

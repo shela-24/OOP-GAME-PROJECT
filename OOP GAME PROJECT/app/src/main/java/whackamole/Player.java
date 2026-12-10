@@ -15,18 +15,33 @@ public class Player {
     /** Polymorphism: works with ANY Hittable (Mole, GoldenMole, Bomb, future types...). */
     public void whack(Hittable target) {
         int points = target.onHit();
-        if (points < 0) bombsHit++; else hits++;
+        if (points < 0) 
+        bombsHit++; 
+    else
+         hits++;
         score = Math.max(0, score + points);   // score can never go below 0
     }
 
-    public void miss() { misses++; }
+    public void miss() { 
+        misses++;
+     }
 
     // Read-only access - no setScore() on purpose
-    public String getName()  { return name; }
-    public int getScore()    { return score; }
-    public int getHits()     { return hits; }
-    public int getMisses()   { return misses; }
-    public int getBombsHit() { return bombsHit; }
+    public String getName()  { 
+    return name; 
+    }
+    public int getScore()   { 
+        return score; 
+    }
+    public int getHits()   { 
+        return hits;
+     }
+    public int getMisses()   { 
+        return misses; 
+    }
+    public int getBombsHit() { 
+        return bombsHit;
+     }
 
     public double getAccuracy() {
         int total = hits + misses + bombsHit;

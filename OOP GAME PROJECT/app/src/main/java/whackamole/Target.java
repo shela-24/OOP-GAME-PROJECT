@@ -14,9 +14,15 @@ public abstract class Target implements Hittable {
         this.points = points;
     }
 
-    @Override public String getName() { return name; }
-    @Override public int onHit()      { return points; }
-
+    @Override
+     public String getName() {
+         return name;
+         }
+    @Override 
+    public int onHit() {
+         return points; 
+        }
+    
     public abstract String getSymbol();
     public abstract Color getColor();
 
